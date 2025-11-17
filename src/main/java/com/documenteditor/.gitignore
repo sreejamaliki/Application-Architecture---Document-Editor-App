@@ -1,0 +1,28 @@
+# Compiled class files
+*.class
+build/
+bin/
+
+# Package Files
+*.jar
+*.war
+*.ear
+
+# Logs
+logs/
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Output files
+output/
+*.html
+*.md
+*.json

@@ -1,0 +1,207 @@
+[2025-11-10 13:11:33] Application services initialized successfully
+[2025-11-10 13:11:33] Application observers setup completed
+[2025-11-10 13:11:33] UI Observer setup completed
+[2025-11-10 13:11:33] CLI initialized with injected dependencies
+[2025-11-10 13:11:33] Application starting...
+[2025-11-10 13:11:57] Application services initialized successfully
+[2025-11-10 13:11:57] Application observers setup completed
+[2025-11-10 13:11:57] UI Observer setup completed
+[2025-11-10 13:11:57] CLI initialized with injected dependencies
+[2025-11-10 13:11:57] Application starting...
+[2025-11-10 13:28:25] Application services initialized successfully
+[2025-11-10 13:28:25] Application observers setup completed
+[2025-11-10 13:28:26] UI Observer setup completed
+[2025-11-10 13:28:26] CLI initialized with injected dependencies
+[2025-11-10 13:28:26] Application starting...
+[2025-11-10 13:28:57] Created new document: Computing Science
+[2025-11-10 13:28:57] New document created: Computing Science
+[2025-11-10 13:48:26] Document Editor Application Started
+[2025-11-10 13:48:26] CLI initialized successfully
+[2025-11-10 13:48:49] Created new document: Document one
+[2025-11-10 13:48:49] New document created: Document one
+[2025-11-10 13:51:44] Document Editor Application Started
+[2025-11-10 13:51:44] CLI initialized successfully
+[2025-11-10 13:52:03] Created new document: memo
+[2025-11-10 13:52:03] New document created: memo
+[2025-11-10 13:53:53] Document modified: memo
+[2025-11-10 13:53:53] Document modified: memo
+[2025-11-10 13:53:53] Executed: Added Paragraph to document
+[2025-11-10 13:53:53] Command executed: Add Paragraph to document
+[2025-11-10 13:54:13] Document modified: memo
+[2025-11-10 13:54:13] Document modified: memo
+[2025-11-10 13:54:13] Executed: Added Headline to document
+[2025-11-10 13:54:13] Command executed: Add Headline to document
+[2025-11-10 13:54:28] Document modified: memo
+[2025-11-10 13:54:28] Document modified: memo
+[2025-11-10 13:54:28] Executed: Added Image to document
+[2025-11-10 13:54:28] Command executed: Add Image to document
+[2025-11-10 13:57:37] Failed to import document from: memo.json - Range [12, -1) out of bounds for length 281
+[2025-11-10 13:57:37] ERROR: Failed to import document: memo.json - Import failed: Range [12, -1) out of bounds for length 281
+java.lang.RuntimeException: Import failed: Range [12, -1) out of bounds for length 281
+	at com.documenteditor.services.ImportService.importDocument(ImportService.java:23)
+	at com.documenteditor.CLI.importDocument(CLI.java:412)
+	at com.documenteditor.CLI.importExportOperations(CLI.java:387)
+	at com.documenteditor.CLI.handleMainMenuChoice(CLI.java:85)
+	at com.documenteditor.CLI.start(CLI.java:42)
+	at com.documenteditor.Main.main(Main.java:12)
+Caused by: java.lang.StringIndexOutOfBoundsException: Range [12, -1) out of bounds for length 281
+	at java.base/jdk.internal.util.Preconditions$1.apply(Preconditions.java:55)
+	at java.base/jdk.internal.util.Preconditions$1.apply(Preconditions.java:52)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Preconditions.java:213)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Preconditions.java:210)
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:98)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckFromToIndex(Preconditions.java:112)
+	at java.base/jdk.internal.util.Preconditions.checkFromToIndex(Preconditions.java:349)
+	at java.base/java.lang.String.checkBoundsBeginEnd(String.java:4937)
+	at java.base/java.lang.String.substring(String.java:2899)
+	at com.documenteditor.adapter.DocumentAdapter.deserializeDocument(DocumentAdapter.java:55)
+	at com.documenteditor.adapter.PersistenceAdapter.loadDocument(PersistenceAdapter.java:34)
+	at com.documenteditor.services.ImportService.importDocument(ImportService.java:18)
+	... 5 more
+[2025-11-10 13:58:34] Document saved to: memo
+[2025-11-10 13:58:34] Document exported to: memo
+[2025-11-10 13:59:41] Failed to import document from: memo - Range [53, -1) out of bounds for length 54
+[2025-11-10 13:59:41] ERROR: Failed to import document: memo - Import failed: Range [53, -1) out of bounds for length 54
+java.lang.RuntimeException: Import failed: Range [53, -1) out of bounds for length 54
+	at com.documenteditor.services.ImportService.importDocument(ImportService.java:23)
+	at com.documenteditor.CLI.importDocument(CLI.java:412)
+	at com.documenteditor.CLI.importExportOperations(CLI.java:387)
+	at com.documenteditor.CLI.handleMainMenuChoice(CLI.java:85)
+	at com.documenteditor.CLI.start(CLI.java:42)
+	at com.documenteditor.Main.main(Main.java:12)
+Caused by: java.lang.StringIndexOutOfBoundsException: Range [53, -1) out of bounds for length 54
+	at java.base/jdk.internal.util.Preconditions$1.apply(Preconditions.java:55)
+	at java.base/jdk.internal.util.Preconditions$1.apply(Preconditions.java:52)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Preconditions.java:213)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Preconditions.java:210)
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:98)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckFromToIndex(Preconditions.java:112)
+	at java.base/jdk.internal.util.Preconditions.checkFromToIndex(Preconditions.java:349)
+	at java.base/java.lang.String.checkBoundsBeginEnd(String.java:4937)
+	at java.base/java.lang.String.substring(String.java:2899)
+	at com.documenteditor.adapter.DocumentAdapter.extractValue(DocumentAdapter.java:100)
+	at com.documenteditor.adapter.DocumentAdapter.parseElement(DocumentAdapter.java:76)
+	at com.documenteditor.adapter.DocumentAdapter.deserializeDocument(DocumentAdapter.java:60)
+	at com.documenteditor.adapter.PersistenceAdapter.loadDocument(PersistenceAdapter.java:34)
+	at com.documenteditor.services.ImportService.importDocument(ImportService.java:18)
+	... 5 more
+2025-11-10 14:07:16] Document Editor Application Started
+[2025-11-10 14:07:16] CLI initialized successfully
+[2025-11-10 14:08:08] Created new document: Weekly Report
+[2025-11-10 14:08:09] New document created: Weekly Report
+[2025-11-10 14:15:53] Document Editor Application Started
+[2025-11-10 14:15:53] CLI initialized successfully
+[2025-11-10 14:16:21] Created new document: Weekly Report
+[2025-11-10 14:16:21] New document created: Weekly Report
+[2025-11-15 21:19:04] CLI initialized successfully
+[2025-11-15 21:19:04] Application initialized successfully
+[2025-11-15 21:19:04] Application starting...
+[2025-11-15 21:19:57] Created new document: Project Proposal
+[2025-11-15 21:19:57] New document created: Project Proposal
+[2025-11-16 08:25:09] CLI initialized successfully
+[2025-11-16 08:25:09] Application initialized successfully
+[2025-11-16 08:25:09] Application starting...
+[2025-11-16 08:25:31] Created new document: Meeting Notes
+[2025-11-16 08:25:31] New document created: Meeting Notes
+a[2025-11-16 10:52:24] PDF Export Service initialized with Apache PDFBox
+[2025-11-16 11:04:06] PDF Export Service initialized
+[2025-11-16 11:04:06] Google Drive service initialized successfully
+[2025-11-16 11:04:06] CLI initialized successfully with PDF and Google Drive support
+[2025-11-16 11:04:06] Application initialized successfully
+[2025-11-16 11:04:06] Application starting...
+[2025-11-16 11:04:53] Created new document: hello world
+[2025-11-16 11:04:53] New document created: hello world
+[2025-11-16 11:05:23] PDF exported successfully: document.pdf
+[2025-11-16 11:05:26] PDF exported successfully: hello world.pdf
+[2025-11-16 11:05:26] Document saved to: hello world.json
+[2025-11-16 11:05:27] Document exported to: hello world.json
+[2025-11-16 11:05:40] Retrieved 0 files from Google Drive
+[2025-11-16 11:05:54] Document saved to: temp_1763280354287.json
+[2025-11-16 11:05:54] File uploaded to Google Drive: temp_1763280354287.json (ID: gd_1763280354290_temp_1763280354287.json)
+[2025-11-16 11:05:54] Document saved to Google Drive: document.pdf (ID: gd_1763280354290_temp_1763280354287.json)
+[2025-11-16 11:12:10] PDF Export Service initialized
+[2025-11-16 11:12:10] Google Drive service initialized successfully
+[2025-11-16 11:12:10] CLI initialized successfully with PDF and Google Drive support
+[2025-11-16 11:12:10] Application initialized successfully
+[2025-11-16 11:12:10] Application starting...
+[2025-11-16 11:12:38] Created new document: My docs
+[2025-11-16 11:12:38] New document created: My docs
+[2025-11-16 11:13:00] PDF exported successfully: output.pdf
+[2025-11-16 11:13:16] Retrieved 0 files from Google Drive
+[2025-11-16 11:13:28] Document saved to: temp_1763280808033.json
+[2025-11-16 11:13:28] File uploaded to Google Drive: temp_1763280808033.json (ID: gd_1763280808038_temp_1763280808033.json)
+[2025-11-16 11:13:28] Document saved to Google Drive: output (ID: gd_1763280808038_temp_1763280808033.json)
+[2025-11-16 11:13:36] Retrieved 1 files from Google Drive
+[2025-11-16 11:13:45] Retrieved 1 files from Google Drive[
+[2025-11-16 11:35:37] PDF Export Service initialized
+[2025-11-16 11:35:37] Google Drive service initialized successfully
+[2025-11-16 11:35:37] CLI initialized successfully with PDF and Google Drive support
+[2025-11-16 11:35:37] Application initialized successfully
+[2025-11-16 11:35:37] Application starting...
+[2025-11-16 11:35:59] Retrieved 0 files from Google Drive
+[2025-11-16 11:36:04] Retrieved 0 files from Google Drive
+[2025-11-17 12:03:52] PDF Export Service initialized
+[2025-11-17 12:03:52] Google Drive service initialized successfully
+[2025-11-17 12:03:52] CLI initialized successfully with PDF and Google Drive support
+[2025-11-17 12:03:52] Application initialized successfully
+[2025-11-17 12:03:52] Application starting...
+[2025-11-17 12:04:28] Retrieved 0 files from Google Drive
+[2025-11-17 12:04:35] Retrieved 0 files from Google Drive
+[2025-11-17 12:32:55] PDF Export Service initialized
+[2025-11-17 12:32:55] Google Drive service initialized successfully
+[2025-11-17 12:32:55] CLI initialized successfully with PDF and Google Drive support
+[2025-11-17 12:32:55] Application initialized successfully
+[2025-11-17 12:32:55] Application starting...
+[2025-11-17 12:37:01] PDF Export Service initialized
+[2025-11-17 12:37:01] Google Drive service initialized successfully
+[2025-11-17 12:37:01] CLI initialized successfully with PDF and Google Drive support
+[2025-11-17 12:37:01] Application initialized successfully
+[2025-11-17 12:37:01] Application starting...
+[2025-11-17 12:37:23] Created new document: Project Proposal
+[2025-11-17 12:37:23] New document created: Project Proposal
+[2025-11-17 12:37:45] Document modified: Project Proposal
+[2025-11-17 12:37:45] Document modified: Project Proposal
+[2025-11-17 12:37:45] Executed: Added Paragraph to document
+[2025-11-17 12:37:45] Command executed: Add Paragraph to document
+[2025-11-17 12:38:02] Document modified: Project Proposal
+[2025-11-17 12:38:02] Document modified: Project Proposal
+[2025-11-17 12:38:02] Executed: Added Headline to document
+[2025-11-17 12:38:02] Command executed: Add Headline to document
+[2025-11-17 12:38:27] Document modified: Project Proposal
+[2025-11-17 12:38:27] Document modified: Project Proposal
+[2025-11-17 12:38:27] Executed: Added Image to document
+[2025-11-17 12:38:27] Command executed: Add Image to document
+[2025-11-17 12:39:49] PDF exported successfully: output.pdf
+[2025-11-17 12:40:14] Document saved to: temp_1763372414246.json
+[2025-11-17 12:40:14] File uploaded to Google Drive: temp_1763372414246.json (ID: gd_1763372414252_temp_1763372414246.json)
+[2025-11-17 12:40:14] Document saved to Google Drive: john (ID: gd_1763372414252_temp_1763372414246.json)
+[2025-11-17 12:40:19] Retrieved 1 files from Google Drive
+[2025-11-17 12:40:27] Retrieved 1 files from Google Drive
+[2025-11-17 14:33:54] PDF Export Service initialized
+[2025-11-17 14:33:54] Google Drive service initialized successfully
+[2025-11-17 14:33:54] CLI initialized successfully with PDF and Google Drive support
+[2025-11-17 14:33:54] Application initialized successfully
+[2025-11-17 14:33:54] Application starting...
+[2025-11-17 14:34:21] Created new document: Project Proposal
+[2025-11-17 14:34:21] New document created: Project Proposal
+[2025-11-17 14:36:03] Document modified: Project Proposal
+[2025-11-17 14:36:03] Document modified: Project Proposal
+[2025-11-17 14:36:03] Executed: Added Paragraph to document
+[2025-11-17 14:36:03] Command executed: Add Paragraph to document
+[2025-11-17 14:36:52] Document modified: Project Proposal
+[2025-11-17 14:36:52] Document modified: Project Proposal
+[2025-11-17 14:36:52] Executed: Added Headline to document
+[2025-11-17 14:36:52] Command executed: Add Headline to document
+[2025-11-17 14:37:11] Document modified: Project Proposal
+[2025-11-17 14:37:11] Document modified: Project Proposal
+[2025-11-17 14:37:11] Executed: Added Image to document
+[2025-11-17 14:37:11] Command executed: Add Image to document
+[2025-11-17 14:39:55] Document loaded from: hello world.json
+[2025-11-17 14:39:55] Document imported from: hello world.json
+[2025-11-17 14:39:55] Set current document to: hello world
+[2025-11-17 14:40:14] PDF exported successfully: report.pdf
+[2025-11-17 14:40:45] Document saved to: temp_1763379645986.json
+[2025-11-17 14:40:46] File uploaded to Google Drive: temp_1763379645986.json (ID: gd_1763379645988_temp_1763379645986.json)
+[2025-11-17 14:40:46] Document saved to Google Drive: Report (ID: gd_1763379645988_temp_1763379645986.json)
+[2025-11-17 14:40:52] Retrieved 1 files from Google Drive
+[2025-11-17 14:41:06] Retrieved 1 files from Google Drive
